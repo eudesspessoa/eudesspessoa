@@ -38,19 +38,6 @@ Sou um desenvolvedor web, além de atuar ativamente na área de infraestrutura d
 
 ---
 
-### 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=eudesspessoa&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eudesspessoa&layout=compact&theme=tokyonight&langs_count=6" alt="Linguagens Mais Utilizadas" height="180em" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO_GITHUB&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
----
-
 ### 🤝 Conecte-se Comigo
 
 <p align="left">
