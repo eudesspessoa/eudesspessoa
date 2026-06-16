@@ -1,14 +1,14 @@
-# Olá, eu sou o Eudes Pessoa! 👋
+# Olá, me chamo Eudes Pessoa! 👋
 
-### Web Developer | Infraestrutura & Redes | Entusiasta de Xadrez
+### Web Developer | Infraestrutura & Redes 
 
-Sou um desenvolvedor web, além de atuar ativamente na área de infraestrutura de redes e suporte técnico de alta complexidade em ISPs. Adoro otimizar a performance tanto de códigos quanto de hardwares, sempre buscando o equilíbrio perfeito entre eficiência e segurança.
+Sou um desenvolvedor web, além de atuar ativamente na área de infraestrutura de redes e suporte técnico de alta complexidade em ISPs.
 
 ---
 
 ### 🚀 Sobre Mim
 
-- 💻 Atualmente desenvolvendo o **Projeto Nobre**, uma aplicação web social interativa utilizando PHP e MySQL.
+- 💻 Atualmente estou desenvolvendo o **Projeto Nobre**, uma aplicação web social interativa utilizando PHP e MySQL.
 - 🌐 Experiência sólida em suporte técnico e coordenação de redes de provedores de internet (ISP), otimização de Wi-Fi 6, gerência de frequências e monitoramento de ativos.
 
 ---
